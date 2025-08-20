@@ -1,0 +1,91 @@
+{
+  "api": {
+    "alphaVantage": {
+      "apiKey": "",
+      "baseUrl": "https://www.alphavantage.co/query",
+      "rateLimit": {
+        "requestsPerMinute": 5,
+        "requestsPerDay": 500
+      }
+    },
+    "binance": {
+      "baseUrl": "https://api.binance.com/api/v3",
+      "rateLimit": {
+        "requestsPerMinute": 1200,
+        "requestsPerSecond": 20
+      }
+    },
+    "yahooFinance": {
+      "baseUrl": "https://query1.finance.yahoo.com/v8/finance/chart",
+      "rateLimit": {
+        "requestsPerMinute": 100
+      }
+    }
+  },
+  "trading": {
+    "defaultTimeframes": ["1h", "4h", "1d"],
+    "maxCandlesPerRequest": 500,
+    "patternAnalysis": {
+      "pivotLookback": 5,
+      "minPatternConfidence": 0.5,
+      "supportedPatterns": [
+        "support_resistance",
+        "trend_lines",
+        "triangles",
+        "head_shoulders",
+        "double_top_bottom"
+      ]
+    },
+    "technicalIndicators": {
+      "rsi": {
+        "period": 14,
+        "overbought": 70,
+        "oversold": 30
+      },
+      "macd": {
+        "fastPeriod": 12,
+        "slowPeriod": 26,
+        "signalPeriod": 9
+      },
+      "bollinger": {
+        "period": 20,
+        "standardDeviations": 2
+      },
+      "movingAverages": {
+        "sma": [20, 50, 200],
+        "ema": [12, 26, 50]
+      }
+    },
+    "riskManagement": {
+      "conservative": {
+        "minConfidence": 0.7,
+        "stopLossATRMultiplier": 1.0,
+        "takeProfitATRMultiplier": 2.0,
+        "maxSignalsPerSymbol": 1
+      },
+      "moderate": {
+        "minConfidence": 0.5,
+        "stopLossATRMultiplier": 1.5,
+        "takeProfitATRMultiplier": 2.5,
+        "maxSignalsPerSymbol": 2
+      },
+      "aggressive": {
+        "minConfidence": 0.3,
+        "stopLossATRMultiplier": 2.0,
+        "takeProfitATRMultiplier": 3.0,
+        "maxSignalsPerSymbol": 3
+      }
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "enableFileLogging": false,
+    "logDirectory": "./logs"
+  },
+  "server": {
+    "name": "trading-mcp-server",
+    "version": "1.0.0",
+    "maxConcurrentRequests": 10,
+    "requestTimeout": 30000
+  }
+}

@@ -1,0 +1,13 @@
+version: "2"
+authtoken: your_ngrok_auth_token_here
+tunnels:
+  trading-server:
+    proto: http
+    addr: 3000
+    hostname: your-custom-domain.ngrok-free.app  # Optional: custom domain
+    inspect: true
+    bind_tls: true
+    schemes: ["https"]
+    host_header: localhost:3000
+    # Optional: Basic auth for security
+    # auth: "username:password"

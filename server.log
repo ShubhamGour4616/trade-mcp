@@ -1,0 +1,11 @@
+
+> trading-mcp-server@1.0.0 mcp-http
+> tsx src/mcp-http-server.ts
+
+[2025-08-19T20:23:55.410Z] WARN: Alpha Vantage API key not provided. Using demo data.
+[2025-08-19T20:23:55.411Z] INFO: Configuration loaded successfully
+[2025-08-19T20:23:55.418Z] INFO: Trading MCP-HTTP Server running on port 3000
+[2025-08-19T20:23:55.418Z] INFO: MCP endpoints available at http://localhost:3000/mcp/
+🚀 Trading MCP Server running on http://localhost:3000
+📡 MCP endpoints ready for Claude web connector
+🔗 Use your ngrok URL: https://your-ngrok-url.ngrok-free.app
